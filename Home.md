@@ -6,4 +6,4 @@ This started as an analysis of how to partition citizens into election districts
 
 Written in Javascript, running in a plain index.html web page, with the ability to download and upload saved states of the grid.
 
-![](screen_shot.jpg)
+![image](https://github.com/nradonic/color_blobs_3/blob/master/screen_shot.jpg)
