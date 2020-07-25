@@ -16,4 +16,5 @@ About 1 random cell moves per cycle, and only 1 space in any of 8 directions, as
 
 Colors: B/W - 2 colors, 1 bit; 3 colors RGB; 4 colors RGB+Black, 8 colors Black,R,G,B,RG,RB,GB,RGB-White; 27 - 0, 128 255 for each of R,G,B giving 3^3 = 27 colors
 
+Files are saved as JSON representations of internal state, to the downloads directory, and uploaded from there.
 ![image](https://github.com/nradonic/color_blobs_3/blob/master/screen_shot.jpg)
