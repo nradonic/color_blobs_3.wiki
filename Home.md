@@ -12,6 +12,8 @@ The circles are proportional in area to the number of colored tiles of that colo
 
 The grid size goes up to 40x40, and the calculations go up as N^3, so there are practical limits.
 
-About 1 cell moves per cycle, and only 1 space in any of 8 directions, as puts it closer to the target color center.
+About 1 random cell moves per cycle, and only 1 space in any of 8 directions, as puts it closer to the target color center.
+
+Colors: B/W - 2 colors, 1 bit; 3 colors RGB; 4 colors RGB+Black, 8 colors Black,R,G,B,RG,RB,GB,RGB-White; 27 - 0, 128 255 for each of R,G,B giving 3^3 = 27 colors
 
 ![image](https://github.com/nradonic/color_blobs_3/blob/master/screen_shot.jpg)
